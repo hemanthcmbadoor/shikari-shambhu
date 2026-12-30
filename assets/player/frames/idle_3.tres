@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://dqp6aycgqpnuc"]
+
+[ext_resource type="Texture2D" uid="uid://cvd71ai1try4j" path="res://assets/lab/tile-set (4).png" id="1_cpjhx"]
+
+[resource]
+atlas = ExtResource("1_cpjhx")
+region = Rect2(787.16705, 300.16675, 138.84314, 292.56238)

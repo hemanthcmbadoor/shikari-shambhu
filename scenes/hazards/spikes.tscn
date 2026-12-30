@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://c473y36812ctg"]
+
+[ext_resource type="Script" uid="uid://cixopsx73tr5k" path="res://scripts/retractable_spikes.gd" id="1_us252"]
+[ext_resource type="Texture2D" uid="uid://nxo5qusdcjdd" path="res://assets/hazards/frames/retractable_energy_spike_1.tres" id="2_us252"]
+[ext_resource type="Texture2D" uid="uid://buo2fkkh4mqyr" path="res://assets/hazards/frames/retractable_energy_spike_2.tres" id="3_cpv8q"]
+[ext_resource type="Texture2D" uid="uid://xywerb454b0a" path="res://assets/hazards/frames/retractable_energy_spike_3.tres" id="4_s0d5s"]
+[ext_resource type="Texture2D" uid="uid://dmc0vegtrpq8c" path="res://assets/hazards/frames/retractable_energy_spike_4.tres" id="5_bnv3o"]
+[ext_resource type="Texture2D" uid="uid://byuuh1hm5jhg2" path="res://assets/hazards/frames/retractable_energy_spike_5.tres" id="6_pxw0n"]
+[ext_resource type="Texture2D" uid="uid://dl5sc4s60vwkb" path="res://assets/hazards/frames/retractable_energy_spike_6.tres" id="7_x6r0p"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_us252")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_cpv8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_s0d5s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bnv3o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_pxw0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_x6r0p")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
+size = Vector2(239, 88)
+
+[node name="Spikes" type="Area2D" unique_id=2121171066]
+script = ExtResource("1_us252")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1542797695]
+sprite_frames = SubResource("SpriteFrames_ql73s")
+autoplay = "default"
+frame_progress = 0.65339
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=335211003]
+position = Vector2(-3.5, 18)
+shape = SubResource("RectangleShape2D_ql73s")

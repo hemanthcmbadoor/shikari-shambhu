@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://big1tvkmtuit3"]
+
+[ext_resource type="Script" uid="uid://bjbwpjv60r7iy" path="res://scripts/hazard.gd" id="1_2x6wl"]
+[ext_resource type="Texture2D" uid="uid://bd2vlpg57ax80" path="res://assets/hazards/frames/spiked_metal_trap_1.tres" id="2_2x6wl"]
+[ext_resource type="Texture2D" uid="uid://bvuk71svclfs2" path="res://assets/hazards/frames/spiked_metal_trap_2.tres" id="3_loira"]
+[ext_resource type="Texture2D" uid="uid://4phq4pjyqwk6" path="res://assets/hazards/frames/spiked_metal_trap_3.tres" id="4_0n5ti"]
+[ext_resource type="Texture2D" uid="uid://bgptdv41p7abn" path="res://assets/hazards/frames/spiked_metal_trap_4.tres" id="5_p7ro6"]
+[ext_resource type="Texture2D" uid="uid://b7xs67ljbdo1j" path="res://assets/hazards/frames/spiked_metal_trap_5.tres" id="6_kgd47"]
+[ext_resource type="Texture2D" uid="uid://cdher3wwujwhj" path="res://assets/hazards/frames/spiked_metal_trap_6.tres" id="7_5wj5e"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_2x6wl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_loira")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0n5ti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_p7ro6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kgd47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5wj5e")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
+size = Vector2(302, 100)
+
+[node name="MetalTrap" type="Area2D" unique_id=2121171066]
+script = ExtResource("1_2x6wl")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1542797695]
+sprite_frames = SubResource("SpriteFrames_ql73s")
+autoplay = "default"
+frame_progress = 0.48228016
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=335211003]
+position = Vector2(-1, 8)
+shape = SubResource("RectangleShape2D_ql73s")

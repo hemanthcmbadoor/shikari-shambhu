@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://muh558nk24rb"]
+
+[ext_resource type="Script" uid="uid://bjbwpjv60r7iy" path="res://scripts/hazard.gd" id="1_3fkhj"]
+[ext_resource type="Texture2D" uid="uid://b1w6isf55fxo6" path="res://assets/hazards/frames/acid_1.tres" id="2_r7t5b"]
+[ext_resource type="Texture2D" uid="uid://cauru7xet5jl4" path="res://assets/hazards/frames/acid_2.tres" id="3_xv07r"]
+[ext_resource type="Texture2D" uid="uid://csaswsf5f5ijq" path="res://assets/hazards/frames/acid_3.tres" id="4_6ipol"]
+[ext_resource type="Texture2D" uid="uid://bpw357w3s0420" path="res://assets/hazards/frames/acid_4.tres" id="5_o4rqb"]
+[ext_resource type="Texture2D" uid="uid://djygnyotw6exu" path="res://assets/hazards/frames/acid_5.tres" id="6_v1jtq"]
+[ext_resource type="Texture2D" uid="uid://borxotdtaixou" path="res://assets/hazards/frames/acid_6.tres" id="7_noor6"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_r7t5b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xv07r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6ipol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_o4rqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_v1jtq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_noor6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
+size = Vector2(326, 65)
+
+[node name="AcidPool" type="Area2D" unique_id=498025750]
+script = ExtResource("1_3fkhj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=374077033]
+sprite_frames = SubResource("SpriteFrames_ql73s")
+autoplay = "default"
+frame_progress = 0.58326983
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1853836003]
+position = Vector2(-1, 22.5)
+shape = SubResource("RectangleShape2D_ql73s")

@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://dgvehojndvul0"]
+
+[ext_resource type="Script" uid="uid://cds3trvwk0jkh" path="res://scripts/player.gd" id="1_lgqa7"]
+[ext_resource type="Texture2D" uid="uid://b5nw0uw3wurqm" path="res://assets/player/frames/idle_1.tres" id="1_lvxji"]
+[ext_resource type="Texture2D" uid="uid://cjyr6i5hgndtw" path="res://assets/player/frames/idle_2.tres" id="2_p47bc"]
+[ext_resource type="Texture2D" uid="uid://dqp6aycgqpnuc" path="res://assets/player/frames/idle_3.tres" id="3_75vfm"]
+[ext_resource type="Texture2D" uid="uid://blkdvm7nndmt3" path="res://assets/player/frames/idle_4.tres" id="4_0owmy"]
+[ext_resource type="Texture2D" uid="uid://i0yogh4vo4rh" path="res://assets/player/frames/jump_1.tres" id="5_uf5tr"]
+[ext_resource type="Texture2D" uid="uid://bjclumexcctxe" path="res://assets/player/frames/jump_2.tres" id="6_lgqa7"]
+[ext_resource type="Texture2D" uid="uid://cb20yt10k4lhd" path="res://assets/player/frames/jump_3.tres" id="7_8ydkj"]
+[ext_resource type="Texture2D" uid="uid://bcnwhbfj45gdn" path="res://assets/player/frames/jump_4.tres" id="8_3j4b4"]
+[ext_resource type="Texture2D" uid="uid://b8oo72uppys75" path="res://assets/player/frames/jump_5.tres" id="9_yj68g"]
+[ext_resource type="Texture2D" uid="uid://dr6mujroaje64" path="res://assets/player/frames/jump_6.tres" id="10_ioxgp"]
+[ext_resource type="Texture2D" uid="uid://bxvnlmby7fpor" path="res://assets/player/frames/run_1.tres" id="11_cnsyf"]
+[ext_resource type="Texture2D" uid="uid://cn0ee68bcogcx" path="res://assets/player/frames/run_2.tres" id="12_007i1"]
+[ext_resource type="Texture2D" uid="uid://bxfwp7exkx5nj" path="res://assets/player/frames/run_3.tres" id="13_6cv16"]
+[ext_resource type="Texture2D" uid="uid://b2p71mqbd168l" path="res://assets/player/frames/run_4.tres" id="14_j4nxn"]
+[ext_resource type="Texture2D" uid="uid://v812v5m034pb" path="res://assets/player/frames/run_5.tres" id="15_28m0y"]
+[ext_resource type="Texture2D" uid="uid://c30nf62uvde0b" path="res://assets/player/frames/run_6.tres" id="16_uniwh"]
+[ext_resource type="Texture2D" uid="uid://d23d1f0qxv3jg" path="res://assets/player/frames/run_7.tres" id="17_iqsei"]
+[ext_resource type="Texture2D" uid="uid://cnb0jvdydly3t" path="res://assets/player/frames/run_8.tres" id="18_tffgl"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6iamk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_lvxji")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_p47bc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_75vfm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0owmy")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_uf5tr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lgqa7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8ydkj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_3j4b4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_yj68g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ioxgp")
+}],
+"loop": 0,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_cnsyf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_007i1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_6cv16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_j4nxn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_28m0y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_uniwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_iqsei")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_tffgl")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 9.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_uf5tr"]
+radius = 32.0
+height = 136.0
+
+[node name="Player" type="CharacterBody2D" unique_id=865406460 groups=["player"]]
+script = ExtResource("1_lgqa7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2074969309]
+scale = Vector2(0.45, 0.45)
+sprite_frames = SubResource("SpriteFrames_6iamk")
+animation = &"idle"
+frame_progress = 0.49858263
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=836720590]
+shape = SubResource("CapsuleShape2D_uf5tr")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=391239497]
+position_smoothing_enabled = true
+position_smoothing_speed = 6.0
+rotation_smoothing_enabled = true

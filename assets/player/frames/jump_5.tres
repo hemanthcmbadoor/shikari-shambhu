@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://b8oo72uppys75"]
+
+[ext_resource type="Texture2D" uid="uid://bkbwelhax3gq7" path="res://assets/player/player-sprite.png" id="1_3depi"]
+
+[resource]
+atlas = ExtResource("1_3depi")
+region = Rect2(1856.9602, 691.4995, 231.04053, 287.00037)
