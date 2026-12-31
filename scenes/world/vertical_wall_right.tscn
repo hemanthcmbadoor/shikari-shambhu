@@ -1,15 +1,12 @@
 [gd_scene format=3 uid="uid://bku6aksb1v5lj"]
 
-[ext_resource type="Texture2D" uid="uid://cdnwxiuag2x7s" path="res://assets/lab/tile-set (5).png" id="1_por3o"]
+[ext_resource type="Texture2D" uid="uid://dqwbht1sk18si" path="res://assets/lab/tile-set (15).png" id="1_por3o"]
 
 [node name="VerticalWallRight" type="StaticBody2D" unique_id=1339279723]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1203257826]
-position = Vector2(6.166501, -4.7755013)
-scale = Vector2(0.80100006, 0.68688464)
+position = Vector2(-1, 1)
+scale = Vector2(0.14808522, 0.3196455)
 texture = ExtResource("1_por3o")
 region_enabled = true
-region_rect = Rect2(2493.7546, 629.19147, 69.71582, 283.8388)
-
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=2113881019]
-polygon = PackedVector2Array(-21, -96, 17, -71, 19, 90, -21, 63)
+region_rect = Rect2(366.57593, 55.915527, 1323.2612, 1940.4126)

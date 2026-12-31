@@ -1,15 +1,16 @@
 [gd_scene format=3 uid="uid://doctm5neq3kcv"]
 
-[ext_resource type="Texture2D" uid="uid://cdnwxiuag2x7s" path="res://assets/lab/tile-set (5).png" id="1_0qf3s"]
+[ext_resource type="Texture2D" uid="uid://c5s8ndaks6d1v" path="res://assets/lab/tile-set (16).png" id="1_0qf3s"]
 
 [node name="FloorLeft" type="StaticBody2D" unique_id=1339279723]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1203257826]
-position = Vector2(-0.49999973, 1.4999985)
-scale = Vector2(0.602, 0.643)
+position = Vector2(-1.1124876, -1.4999907)
+scale = Vector2(0.4489264, 0.5613497)
 texture = ExtResource("1_0qf3s")
 region_enabled = true
-region_rect = Rect2(629.675, 253.46286, 398.66998, 140.53937)
+region_rect = Rect2(121.331, 483.231, 1141.949, 335.871)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=2066935340]
-polygon = PackedVector2Array(-119, 0, 119, 0, 120, 46, -82, 47, -118, 28)
+position = Vector2(-122, -22)
+polygon = PackedVector2Array(-114, -10, 336, -8, 309, 33, 309, 57, -127, 59, -134, 39, -132, 16)

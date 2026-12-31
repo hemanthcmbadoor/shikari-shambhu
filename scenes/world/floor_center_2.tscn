@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://0xovatmgp5i5"]
+
+[ext_resource type="Texture2D" uid="uid://drvdqjgohnp05" path="res://assets/lab/tile-set (13).png" id="1_uteqf"]
+
+[node name="FloorCenter2" type="StaticBody2D" unique_id=1339279723]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1203257826]
+scale = Vector2(0.44, 0.643)
+texture = ExtResource("1_uteqf")
+region_enabled = true
+region_rect = Rect2(33.590057, 346.44778, 969.03296, 262.8599)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1571705508]
+polygon = PackedVector2Array(-186, -21, 175, -20, 154, 24, 156, 45, -209, 48, -206, 22)

@@ -2,15 +2,15 @@
 
 [ext_resource type="Texture2D" uid="uid://cvd71ai1try4j" path="res://assets/lab/tile-set (4).png" id="1_ksju7"]
 [ext_resource type="Texture2D" uid="uid://bc61avrn6775a" path="res://assets/lab/tile-set (1).png" id="2_6761a"]
-[ext_resource type="Texture2D" uid="uid://gxch2ikxia8g" path="res://assets/lab/tile-set (2).png" id="2_oc4kc"]
+[ext_resource type="PackedScene" uid="uid://3xi2h1ohatd0" path="res://scenes/world/wall_1.tscn" id="2_dnkej"]
 [ext_resource type="PackedScene" uid="uid://dlaadqku31gbu" path="res://scenes/world/floor_center.tscn" id="2_x42e6"]
 [ext_resource type="PackedScene" uid="uid://doctm5neq3kcv" path="res://scenes/world/floor_left.tscn" id="3_6761a"]
 [ext_resource type="PackedScene" uid="uid://dgvehojndvul0" path="res://scenes/player/player.tscn" id="3_nsrm0"]
 [ext_resource type="PackedScene" uid="uid://rsco7jo5l52e" path="res://scenes/world/floor_right.tscn" id="4_sk5k4"]
 [ext_resource type="PackedScene" uid="uid://bnoi0uewinef7" path="res://scenes/world/vertical_wall_left.tscn" id="7_s8va5"]
-[ext_resource type="PackedScene" uid="uid://bku6aksb1v5lj" path="res://scenes/world/vertical_wall_right.tscn" id="8_dga24"]
 [ext_resource type="Script" uid="uid://bjbwpjv60r7iy" path="res://scripts/hazard.gd" id="9_qxy0u"]
 [ext_resource type="PackedScene" uid="uid://c473y36812ctg" path="res://scenes/hazards/spikes.tscn" id="10_excbq"]
+[ext_resource type="PackedScene" uid="uid://0xovatmgp5i5" path="res://scenes/world/floor_center_2.tscn" id="11_wtwp4"]
 [ext_resource type="PackedScene" uid="uid://clos8hr3jpmhy" path="res://scenes/world/hover_platform.tscn" id="12_iav0o"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ql73s"]
@@ -58,59 +58,37 @@ region_enabled = true
 region_rect = Rect2(1663.8167, 993.7239, 78.000244, 171.83984)
 metadata/_edit_lock_ = true
 
-[node name="Sprite2D5" type="Sprite2D" parent="PitBackLayer" unique_id=138290941]
-position = Vector2(1046.0001, 694.31946)
-scale = Vector2(1.9558108, 1.7159754)
-texture = ExtResource("2_oc4kc")
-region_enabled = true
-region_rect = Rect2(2372.204, 596.65094, 48.9834, 158.63275)
-metadata/_edit_lock_ = true
-
-[node name="Sprite2D6" type="Sprite2D" parent="PitBackLayer" unique_id=931644195]
-position = Vector2(1046, 423.00003)
-scale = Vector2(1.9558108, 1.7159754)
-texture = ExtResource("2_oc4kc")
-region_enabled = true
-region_rect = Rect2(2372.204, 596.65094, 48.9834, 158.63275)
-metadata/_edit_lock_ = true
-
-[node name="Sprite2D7" type="Sprite2D" parent="PitBackLayer" unique_id=1445232025]
-position = Vector2(1046, 152.00005)
-scale = Vector2(1.9558108, 1.7159754)
-texture = ExtResource("2_oc4kc")
-region_enabled = true
-region_rect = Rect2(2372.204, 596.65094, 48.9834, 158.63275)
-metadata/_edit_lock_ = true
-
-[node name="Sprite2D8" type="Sprite2D" parent="PitBackLayer" unique_id=1785436262]
-position = Vector2(1046, -29.99999)
-scale = Vector2(1.9558108, 1.7159754)
-texture = ExtResource("2_oc4kc")
-region_enabled = true
-region_rect = Rect2(2372.204, 684.86456, 48.9834, 70.41913)
-metadata/_edit_lock_ = true
+[node name="VerticalWallRight" parent="PitBackLayer" unique_id=1339279723 instance=ExtResource("2_dnkej")]
+position = Vector2(1065, 643)
 
 [node name="DirtLayer" type="Node2D" parent="." unique_id=428031384]
 z_index = -2
 position = Vector2(-3869, 1244)
 
 [node name="DirtSprite" type="Sprite2D" parent="DirtLayer" unique_id=1185006031]
-position = Vector2(-134.99991, 616.5)
-scale = Vector2(2.1808517, 2.0728154)
+position = Vector2(-167.49971, 666)
+scale = Vector2(2.3537228, 2.5533977)
 texture = ExtResource("2_6761a")
 region_enabled = true
 region_rect = Rect2(77.20087, 227.22955, 376.2009, 206.77133)
 
 [node name="DirtSprite2" type="Sprite2D" parent="DirtLayer" unique_id=1489243483]
-position = Vector2(1530, 615.24994)
-scale = Vector2(2.2659576, 2.0266984)
+position = Vector2(1521.9999, 671.25)
+scale = Vector2(2.223404, 2.5703878)
 texture = ExtResource("2_6761a")
 region_enabled = true
 region_rect = Rect2(77.20087, 227.22955, 376.2009, 206.77133)
 
 [node name="DirtSprite3" type="Sprite2D" parent="DirtLayer" unique_id=64178090]
-position = Vector2(2387, 689)
-scale = Vector2(2.3257978, 2.0121357)
+position = Vector2(2374, 761.00024)
+scale = Vector2(2.3257978, 2.6383722)
+texture = ExtResource("2_6761a")
+region_enabled = true
+region_rect = Rect2(509.09326, 295.35178, 374.5467, 133.83032)
+
+[node name="DirtSprite4" type="Sprite2D" parent="DirtLayer" unique_id=1292672102]
+position = Vector2(2611, 761.0001)
+scale = Vector2(2.3257978, 2.6383722)
 texture = ExtResource("2_6761a")
 region_enabled = true
 region_rect = Rect2(509.09326, 295.35178, 374.5467, 133.83032)
@@ -122,122 +100,38 @@ position = Vector2(-3869, 1244)
 [node name="WorldLayer" type="Node2D" parent="." unique_id=688483098]
 position = Vector2(-3869, 1244)
 
-[node name="FloorCenter" parent="WorldLayer" unique_id=1339279723 instance=ExtResource("2_x42e6")]
-position = Vector2(56, 394)
-
-[node name="FloorCenter2" parent="WorldLayer" unique_id=926603661 instance=ExtResource("2_x42e6")]
-position = Vector2(-91, 394)
-
-[node name="FloorCenter3" parent="WorldLayer" unique_id=1687421028 instance=ExtResource("2_x42e6")]
-position = Vector2(-237, 394)
-
-[node name="FloorCenter25" parent="WorldLayer" unique_id=119481173 instance=ExtResource("2_x42e6")]
-position = Vector2(536, 814)
-
-[node name="FloorCenter26" parent="WorldLayer" unique_id=1694818975 instance=ExtResource("2_x42e6")]
-position = Vector2(683, 814)
-
-[node name="FloorCenter27" parent="WorldLayer" unique_id=1993880728 instance=ExtResource("2_x42e6")]
-position = Vector2(830, 814)
-
-[node name="FloorCenter28" parent="WorldLayer" unique_id=1851197543 instance=ExtResource("2_x42e6")]
-position = Vector2(932, 814)
-
-[node name="FloorLeft" parent="WorldLayer" unique_id=728251122 instance=ExtResource("3_6761a")]
-position = Vector2(-430, 391)
-
-[node name="FloorLeft4" parent="WorldLayer" unique_id=619522429 instance=ExtResource("3_6761a")]
-position = Vector2(343, 811)
-
-[node name="FloorRight" parent="WorldLayer" unique_id=905583243 instance=ExtResource("4_sk5k4")]
-position = Vector2(251, 391)
-
-[node name="FloorRight9" parent="WorldLayer" unique_id=804318961 instance=ExtResource("4_sk5k4")]
-position = Vector2(1053, 811)
-
-[node name="FloorCenter4" parent="WorldLayer" unique_id=21222457 instance=ExtResource("2_x42e6")]
-position = Vector2(1666, 391)
-
-[node name="FloorCenter5" parent="WorldLayer" unique_id=1824290660 instance=ExtResource("2_x42e6")]
-position = Vector2(1519, 391)
-
-[node name="FloorCenter6" parent="WorldLayer" unique_id=1162377873 instance=ExtResource("2_x42e6")]
-position = Vector2(1373, 391)
-
 [node name="FloorLeft2" parent="WorldLayer" unique_id=1244936480 instance=ExtResource("3_6761a")]
-position = Vector2(1180, 388)
+position = Vector2(1246, 383)
 
-[node name="FloorRight2" parent="WorldLayer" unique_id=1731968450 instance=ExtResource("4_sk5k4")]
-position = Vector2(1861, 388)
+[node name="FloorLeft4" parent="WorldLayer" unique_id=978356904 instance=ExtResource("3_6761a")]
+position = Vector2(-384, 377)
 
-[node name="FloorCenter7" parent="WorldLayer" unique_id=1408241377 instance=ExtResource("2_x42e6")]
-position = Vector2(2524, 581)
+[node name="FloorRight6" parent="WorldLayer" unique_id=1684007200 instance=ExtResource("4_sk5k4")]
+position = Vector2(1694, 371)
 
-[node name="FloorCenter8" parent="WorldLayer" unique_id=773720605 instance=ExtResource("2_x42e6")]
-position = Vector2(2377, 581)
-
-[node name="FloorCenter9" parent="WorldLayer" unique_id=442123519 instance=ExtResource("2_x42e6")]
-position = Vector2(2231, 581)
-
-[node name="FloorLeft3" parent="WorldLayer" unique_id=1026262384 instance=ExtResource("3_6761a")]
-position = Vector2(2038, 578)
-
-[node name="FloorRight3" parent="WorldLayer" unique_id=721352848 instance=ExtResource("4_sk5k4")]
-position = Vector2(2719, 578)
+[node name="FloorRight9" parent="WorldLayer" unique_id=851113305 instance=ExtResource("4_sk5k4")]
+position = Vector2(2840, 643)
 
 [node name="FloorCenter10" parent="WorldLayer" unique_id=1023636179 instance=ExtResource("2_x42e6")]
-position = Vector2(3986, 592)
-
-[node name="FloorCenter11" parent="WorldLayer" unique_id=484666828 instance=ExtResource("2_x42e6")]
-position = Vector2(3839, 592)
-
-[node name="FloorCenter12" parent="WorldLayer" unique_id=33934193 instance=ExtResource("2_x42e6")]
-position = Vector2(3693, 592)
+position = Vector2(4491, 569)
 
 [node name="FloorLeft5" parent="WorldLayer" unique_id=645740937 instance=ExtResource("3_6761a")]
-position = Vector2(3500, 589)
+position = Vector2(4096, 623)
 
 [node name="FloorRight4" parent="WorldLayer" unique_id=1950996556 instance=ExtResource("4_sk5k4")]
-position = Vector2(4181, 589)
+position = Vector2(4686, 566)
 
 [node name="FloorCenter13" parent="WorldLayer" unique_id=1496794003 instance=ExtResource("2_x42e6")]
-position = Vector2(4861, 420)
-
-[node name="FloorCenter14" parent="WorldLayer" unique_id=759903391 instance=ExtResource("2_x42e6")]
-position = Vector2(4714, 420)
-
-[node name="FloorCenter15" parent="WorldLayer" unique_id=2025360415 instance=ExtResource("2_x42e6")]
-position = Vector2(4568, 420)
+position = Vector2(5366, 397)
 
 [node name="FloorLeft7" parent="WorldLayer" unique_id=690098010 instance=ExtResource("3_6761a")]
-position = Vector2(4375, 417)
+position = Vector2(4880, 394)
 
 [node name="FloorRight5" parent="WorldLayer" unique_id=674399201 instance=ExtResource("4_sk5k4")]
-position = Vector2(5056, 417)
-
-[node name="FloorCenter16" parent="WorldLayer" unique_id=385368715 instance=ExtResource("2_x42e6")]
-position = Vector2(4177, 188)
-
-[node name="FloorCenter17" parent="WorldLayer" unique_id=969054854 instance=ExtResource("2_x42e6")]
-position = Vector2(4030, 188)
-
-[node name="FloorCenter18" parent="WorldLayer" unique_id=510744516 instance=ExtResource("2_x42e6")]
-position = Vector2(3884, 188)
-
-[node name="FloorLeft8" parent="WorldLayer" unique_id=2118783026 instance=ExtResource("3_6761a")]
-position = Vector2(3691, 185)
-
-[node name="FloorRight6" parent="WorldLayer" unique_id=1730023868 instance=ExtResource("4_sk5k4")]
-position = Vector2(4372, 185)
+position = Vector2(5561, 394)
 
 [node name="FloorCenter19" parent="WorldLayer" unique_id=1226796498 instance=ExtResource("2_x42e6")]
 position = Vector2(2682, 52)
-
-[node name="FloorCenter20" parent="WorldLayer" unique_id=812950929 instance=ExtResource("2_x42e6")]
-position = Vector2(2535, 52)
-
-[node name="FloorCenter21" parent="WorldLayer" unique_id=473031806 instance=ExtResource("2_x42e6")]
-position = Vector2(2389, 52)
 
 [node name="FloorLeft9" parent="WorldLayer" unique_id=620539698 instance=ExtResource("3_6761a")]
 position = Vector2(2196, 49)
@@ -248,12 +142,6 @@ position = Vector2(2877, 49)
 [node name="FloorCenter22" parent="WorldLayer" unique_id=640980532 instance=ExtResource("2_x42e6")]
 position = Vector2(3617, -208)
 
-[node name="FloorCenter23" parent="WorldLayer" unique_id=1727426225 instance=ExtResource("2_x42e6")]
-position = Vector2(3470, -208)
-
-[node name="FloorCenter24" parent="WorldLayer" unique_id=948233782 instance=ExtResource("2_x42e6")]
-position = Vector2(3324, -208)
-
 [node name="FloorLeft10" parent="WorldLayer" unique_id=366094768 instance=ExtResource("3_6761a")]
 position = Vector2(3131, -211)
 
@@ -261,31 +149,43 @@ position = Vector2(3131, -211)
 position = Vector2(3812, -211)
 
 [node name="VerticalWallLeft" parent="WorldLayer" unique_id=1891520928 instance=ExtResource("7_s8va5")]
-z_index = -1
-position = Vector2(1938, 510)
-
-[node name="VerticalWallLeft2" parent="WorldLayer" unique_id=284665692 instance=ExtResource("7_s8va5")]
-z_index = -1
-position = Vector2(270, 611)
-scale = Vector2(2.0282722, 2.4608104)
-
-[node name="VerticalWallRight" parent="WorldLayer" unique_id=876235797 instance=ExtResource("8_dga24")]
-z_index = -1
-position = Vector2(4282, 522)
-
-[node name="VerticalWallRight2" parent="WorldLayer" unique_id=1775640612 instance=ExtResource("8_dga24")]
-z_index = -1
-position = Vector2(1138, 609)
-scale = Vector2(1.9125289, 2.4313471)
+position = Vector2(1903.0001, 496)
+scale = Vector2(0.8, 0.8)
 
 [node name="HoverPlatform" parent="WorldLayer" unique_id=813891097 instance=ExtResource("12_iav0o")]
-position = Vector2(3006, 631)
+position = Vector2(3301, 679)
 move_offset = Vector2(240, 0)
 
 [node name="HoverPlatform2" parent="WorldLayer" unique_id=760737896 instance=ExtResource("12_iav0o")]
-position = Vector2(500, 453)
-move_offset = Vector2(450, 0)
+position = Vector2(526, 397)
+move_offset = Vector2(320, 0)
 travel_time = 6.0
+
+[node name="FloorCenter16" parent="WorldLayer" unique_id=1810064837 instance=ExtResource("11_wtwp4")]
+z_index = 1
+position = Vector2(176, 366)
+
+[node name="FloorCenter20" parent="WorldLayer" unique_id=480356713 instance=ExtResource("11_wtwp4")]
+position = Vector2(7, 366)
+
+[node name="FloorCenter17" parent="WorldLayer" unique_id=537540404 instance=ExtResource("11_wtwp4")]
+z_index = -2
+position = Vector2(457, 870)
+
+[node name="FloorCenter25" parent="WorldLayer" unique_id=1159800999 instance=ExtResource("11_wtwp4")]
+z_index = -2
+position = Vector2(2066, 644)
+
+[node name="FloorCenter26" parent="WorldLayer" unique_id=2111085024 instance=ExtResource("11_wtwp4")]
+z_index = -2
+position = Vector2(2428, 644)
+
+[node name="FloorCenter18" parent="WorldLayer" unique_id=1717571770 instance=ExtResource("11_wtwp4")]
+z_index = -2
+position = Vector2(820, 870)
+
+[node name="FloorCenter" parent="WorldLayer" unique_id=1268548427 instance=ExtResource("2_x42e6")]
+position = Vector2(1019, 872)
 
 [node name="ClimbLayer" type="Node2D" parent="." unique_id=2078821135]
 z_index = 1
@@ -299,11 +199,11 @@ position = Vector2(-3869, 1244)
 script = ExtResource("9_qxy0u")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HazardsLayer/FallKillZone" unique_id=1837792885]
-position = Vector2(1385, 851)
+position = Vector2(914, 989)
 shape = SubResource("WorldBoundaryShape2D_ql73s")
 
 [node name="Spikes" parent="HazardsLayer" unique_id=2121171066 instance=ExtResource("10_excbq")]
-position = Vector2(458, 733)
+position = Vector2(524, 794)
 
 [node name="PickupsLayer" type="Node2D" parent="." unique_id=408092004]
 z_index = 2
@@ -311,4 +211,13 @@ position = Vector2(-3869, 1244)
 
 [node name="Player" parent="." unique_id=865406460 instance=ExtResource("3_nsrm0")]
 z_index = 5
-position = Vector2(-4271, 1506)
+position = Vector2(-4415, 1520)
+
+[node name="VerticalWallLeft4" parent="." unique_id=1891223942 instance=ExtResource("7_s8va5")]
+y_sort_enabled = true
+position = Vector2(-3587, 1757)
+
+[node name="VerticalWallLeft5" parent="." unique_id=1854357744 instance=ExtResource("7_s8va5")]
+z_index = -1
+y_sort_enabled = true
+position = Vector2(-3587, 1943)
